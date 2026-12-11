@@ -6,6 +6,7 @@
 % --- PACKAGES ---
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
 \usepackage{geometry}
 \usepackage{hyperref}
 
@@ -13,33 +14,32 @@
 \geometry{top=0.75cm, bottom=0.75cm, left=1.0cm, right=1.0cm}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{2pt}
+\setlength{\parskip}{1.5pt}
 
 \hypersetup{
-    pdftitle={CV Otavio Emanoel de Lima Porto},
+    pdftitle={CV Otavio Emanoel de Lima Porto - Geral},
     pdfauthor={Otavio Emanoel de Lima Porto},
     colorlinks=true,
     linkcolor=black,
     urlcolor=black,
     citecolor=black,
-    bookmarksdepth=1 
+    bookmarksdepth=1
 }
 
 \setcounter{secnumdepth}{0}
 
-% Adjust title spacing to save vertical space (without titlesec)
 \renewcommand{\section}[1]{%
-  \par\vspace{1.0ex plus 0.2ex minus 0.1ex}%
+  \par\vspace{0.75ex plus 0.2ex minus 0.1ex}%
   \noindent{\Large\bfseries #1}\par\nobreak
   \vspace{-0.8ex}%
   \noindent\rule{\linewidth}{0.4pt}\par\nobreak
-  \vspace{0.2ex}%
+  \vspace{0.15ex}%
 }
 
 \makeatletter
 \renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
-  {0.9ex \@plus 0.2ex \@minus 0.1ex}%
-  {0.15ex \@plus 0.1ex}%
+  {0.65ex \@plus 0.15ex \@minus 0.1ex}%
+  {0.1ex \@plus 0.1ex}%
   {\normalfont\normalsize}}
 \def\@listi{\leftmargin\leftmargini
             \parsep 0pt%
@@ -56,13 +56,13 @@
 
 % --- HEADER ---
 \begin{center}
-    {\LARGE \textbf{Otavio Emanoel de Lima Porto}} 
+    {\LARGE \textbf{Otavio Emanoel de Lima Porto}}
     \\ [0.05cm]
     Peruíbe, SP
     {\textbullet}
-    \href{mailto:otavioemanuel6b@gmail.com}{otavioemanuel6b@gmail.com} 
+    \href{mailto:otavioemanuel6b@gmail.com}{otavioemanuel6b@gmail.com}
     {\textbullet}
-    \href{https://www.linkedin.com/in/otavioelima/}{linkedin.com/in/otavioelima} 
+    \href{https://www.linkedin.com/in/otavioelima/}{linkedin.com/in/otavioelima}
     {\textbullet}
     \href{https://github.com/Otavio-Emanoel}{github.com/Otavio-Emanoel}
     {\textbullet}
@@ -71,93 +71,104 @@
 
 % --- RESUMO PROFISSIONAL ---
 \section{Resumo Profissional}
-Desenvolvedor Full-Stack com foco em desenvolvimento back-end, automação e integrações de APIs. Experiência na construção de aplicações web e mobile com Node.js, TypeScript, React, React Native e Next.js. Atuação prática em projetos reais nas áreas de fintech, telemedicina e administração pública, com conhecimentos em infraestrutura em nuvem e sistemas escaláveis.
+Engenheiro de Software / Desenvolvedor Full-Stack com foco em back-end, sistemas distribuídos, APIs REST/WebSocket e apps web/mobile com Go, Node.js, TypeScript, React, Next.js, Java e PHP em Docker e GCP.
 
-% --- SEÇÕES ---
-
-\section{Formação Acadêmica}
-    \subsection*{\texorpdfstring{
-            \textbf{Etec de Peruíbe} \hfill Peruíbe, SP
-        }{
-            Etec de Peruíbe -- Peruíbe, SP
-        }}
-    \textit{Ensino Médio Técnico em Desenvolvimento de Sistemas \hfill Fev 2024 - Dez 2026}
-    \begin{itemize}
-        \item Cursando o 3\textordmasculine{} ano, com foco em lógica de programação, desenvolvimento full-stack e desenvolvimento mobile.
-        \item \textbf{Intercâmbio:} Contemplado com bolsa do Centro Paula Souza (CPS) para estudar na Inglaterra (2026).
-        \item \textbf{Prêmios em Tecnologia:} 1\textordmasculine{} Lugar no Hackathon da Etec de Peruíbe (2025).
-        \item \textbf{Conquistas Acadêmicas:} Medalha de Bronze na OBMEP (2022) e bolsa de Iniciação Científica Júnior - PIC (2023).
-    \end{itemize}
-
-\section{Experiência e Projetos}
+% --- EXPERIÊNCIA PROFISSIONAL ---
+\section{Experiência Profissional}
 
     \subsection*{\texorpdfstring{
-            \textbf{Yup Chat} \hfill \textit{Estágio}
+            \textbf{Yup Chat} \hfill \textit{Estágio -- Híbrido (Peruíbe, SP)}
         }{
             Yup Chat -- Estágio
         }}
-    \textit{Engenheiro de Software \hfill Jul 2026 - Atual}
-        \begin{itemize} 
-            \item Desenvolvi funcionalidades full-stack e fluxos de chat em tempo real para uma plataforma automatizada de atendimento ao cliente, eliminando gargalos de concorrência e otimizando a experiência de ponta a ponta.
-            \item Criei e mantive endpoints de API REST em PHP (Laravel) e Java, elaborando documentação de API e testes unitários para garantir a confiabilidade dos serviços.
+    \textit{Engenheiro de Software (PHP/Laravel, Java, PostgreSQL) \hfill Jul 2026 -- Atual}
+        \begin{itemize}
+            \item Desenvolvi funcionalidades full-stack e fluxos de chat em tempo real em plataforma automatizada de atendimento, eliminando gargalos de concorrência.
+            \item Construí APIs REST em PHP (Laravel) e Java com documentação, testes unitários e otimização de schemas e consultas em PostgreSQL.
         \end{itemize}
 
     \subsection*{\texorpdfstring{
-            \textbf{Secretaria Municipal de Educação} \hfill Peruíbe, SP
+            \textbf{ArbCompany} \hfill \href{https://arb-company.vercel.app}{arb-company.vercel.app} {\textbullet} \textit{Meio Período -- Remoto}
         }{
-            Secretaria Municipal de Educação -- Peruíbe, SP
+            ArbCompany -- Meio Período
         }}
-    \textit{Desenvolvedor Web (Projeto em Parceria) \hfill Dez 2025 - Atual}
+    \textit{Engenheiro de Software (Go, React, Fastify, MongoDB, Docker, GCP) \hfill Fev 2026 -- Jul 2026}
+        \begin{itemize}
+            \item Arquitetei motor distribuído de arbitragem cripto em tempo real integrando APIs de 5 corretoras via pipelines WebSocket de baixa latência.
+            \item Provisionei infraestrutura Docker em VPS no GCP (99,9\% de uptime) e reduzi em $\sim$90\% o egress com Brotli/Gzip em 30.000+ mensagens por ciclo.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Médicos Consulta Online} \hfill \href{https://medicosconsultasonline.com.br/}{medicosconsultasonline.com.br} {\textbullet} \textit{Contrato -- Remoto}
+        }{
+            Medicos Consulta Online -- Contrato
+        }}
+    \textit{Engenheiro de Software (Next.js, Express.js, Firebase) \hfill Jun 2025 -- Dez 2025}
+        \begin{itemize}
+            \item Desenvolvi e entreguei portal de telemedicina integrando API Rapidoc (agendamento) e API Asaas (pagamentos recorrentes) em painel unificado.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{EtecNotes} \hfill \textit{Contrato -- Remoto}
+        }{
+            EtecNotes -- Contrato
+        }}
+    \textit{Engenheiro de Software (Node.js, React, Express.js) \hfill Dez 2025 -- Fev 2026}
+        \begin{itemize}
+            \item Conduzi o ciclo completo (SDLC) de plataforma de gestão educacional, unificando registros acadêmicos para equipe e alunos dentro dos prazos.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Secretaria Municipal de Educação de Peruíbe} \hfill \textit{Projeto em Parceria -- Peruíbe, SP}
+        }{
+            Secretaria Municipal de Educacao -- Projeto em Parceria
+        }}
+    \textit{Desenvolvedor Web \hfill Dez 2025 -- Atual}
         \begin{itemize}
             \item Refatorei e desenvolvi o novo portal web da cidade em parceria direta com a administração municipal, modernizando o acesso público aos serviços da prefeitura.
         \end{itemize}
 
-    \subsection*{\texorpdfstring{
-            \textbf{ArbCompany} \hfill \href{https://arb-company.vercel.app}{Link do Site}
-        }{
-            ArbCompany -- Meio Período
-        }}
-    \textit{Engenheiro de Software -- Meio Período (React, Go, Fastify, MongoDB) \hfill Fev 2026 - Jul 2026}
-        \begin{itemize} 
-            \item Arquitetei uma engine distribuída de arbitragem de criptomoedas em tempo real integrando APIs de 5 corretoras, superando atrasos de execução por meio de pipelines de cotações de alta vazão e baixa latência.
-            \item Provisionei e otimizei a infraestrutura de hospedagem em uma VPS no Google Cloud para garantir alta disponibilidade e tráfego de dados de baixa latência em operações financeiras.
-        \end{itemize}
+% --- PROJETOS ---
+\section{Projetos}
 
     \subsection*{\texorpdfstring{
-            \textbf{EtecNotes} \hfill \textit{Contrato}
+            \textbf{MigrationCore} \hfill \href{https://github.com/Otavio-Emanoel/migrationcore}{github.com/Otavio-Emanoel/migrationcore}
         }{
-            EtecNotes -- Contrato
+            MigrationCore -- GitHub
         }}
-    \textit{Engenheiro de Software (Node.js, React, Express.js) \hfill Dez 2025 - Fev 2026}
-        \begin{itemize} 
-            \item Conduzi o ciclo completo de desenvolvimento (SDLC) de uma plataforma de gestão educacional, resolvendo fluxos fragmentados de registros acadêmicos para equipe e alunos dentro de todos os prazos.
-        \end{itemize}
-
-    \subsection*{\texorpdfstring{
-            \textbf{Médicos Consulta Online} \hfill \href{https://medicosconsultasonline.com.br/}{Link do Site}
-        }{
-            Médicos Consulta Online -- Contrato
-        }}
-    \textit{Engenheiro de Software -- Contrato (Next.js, Express.js, Firebase) \hfill Jun 2025 - Dez 2025}
-        \begin{itemize} 
-            \item Desenvolvi e entreguei um portal de telemedicina sob demanda para assinantes, eliminando gargalos no agendamento de pacientes e divergências em cobranças recorrentes manuais.
-            \item Integrei a API da Rapidoc para agendamento automatizado e a API da Asaas para pagamentos recorrentes e gestão de assinaturas em um painel unificado.
-        \end{itemize}
-
-    \subsection*{\texorpdfstring{
-            \textbf{LabControl} \hfill \href{https://github.com/Otavio-Emanoel/LabControl}{Link do Repositório}
-        }{
-            LabControl -- GitHub
-        }}
-    \textit{Desenvolvedor Mobile e Web (React Native, Express, MySQL) \hfill Projeto Acadêmico}
+    \textit{Plataforma de Paridade e Self-Healing em Migração Cloud (Go, Docker, Testcontainers, LocalStack, Next.js)}
         \begin{itemize}
-            \item Desenvolvi uma solução multiplataforma mobile (React Native) e web com back-end em Node.js, substituindo processos manuais por agendamento dinâmico e controle digital de uso dos laboratórios da Etec de Peruíbe.
+            \item Construí plataforma multi-módulo em Go (SDD) com \texttt{mc-worker}, \texttt{mc-validator} com gêmeos efêmeros (Docker, Testcontainers, LocalStack / \texttt{tflocal}, PostgreSQL), \texttt{git worktree} Tamper Guard, agentes BYO-CLI e Control Plane em Next.js (REST/SSE).
         \end{itemize}
 
-\section{Habilidades}
+    \subsection*{\texorpdfstring{
+            \textbf{Têmpera (TCC)} \hfill \href{https://tempera.vercel.app}{tempera.vercel.app}
+        }{
+            Tempera -- Plataforma Web e Mobile
+        }}
+    \textit{Plataforma de Assistência Culinária (Node.js, Fastify, TS, Next.js 16, React Native, Expo, Vitest, Playwright)}
+        \begin{itemize}
+            \item Desenvolvi monólito modular com Clean Architecture (Zod, OpenAPI 3.0) e clientes web/mobile para uso sem as mãos via gestos (MediaPipe Hands), voz (Web Speech API), IA híbrida (Gemini/Ollama) e Asaas PIX (280 testes Vitest + 49 E2E Playwright).
+        \end{itemize}
+
+% --- FORMAÇÃO ACADÊMICA ---
+\section{Formação Acadêmica}
+    \subsection*{\texorpdfstring{
+            \textbf{Etec de Peruíbe} \hfill Peruíbe, SP
+        }{
+            Etec de Peruibe -- Peruibe, SP
+        }}
+    \textit{Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas \hfill Fev 2024 -- Dez 2026}
     \begin{itemize}
-        \item \textbf{Técnicas:} Node.js, Express, TypeScript, JavaScript, Java, PHP, Laravel, React, Next.js, React Native, Flutter, Go, MySQL, MongoDB, Firebase, Git/GitHub, Linux.
-        \item \textbf{Idiomas:} Português (Nativo), Inglês (C1 - Avançado, Certificação Stafford House International).
+        \item \textbf{Intercâmbio e Prêmios:} Bolsista do Centro Paula Souza em Londres, Inglaterra (Set 2026); 1\textordmasculine{} Lugar no Hackathon Etec (2025); Medalha de Bronze OBMEP (2022); Bolsista PIC/IMPA (2023).
+    \end{itemize}
+
+% --- HABILIDADES E CERTIFICAÇÕES ---
+\section{Habilidades e Certificações}
+    \begin{itemize}
+        \item \textbf{Back-end e Dados:} Go, TypeScript, JavaScript, Java, PHP, SQL, Node.js, Fastify, Express.js, Laravel, REST, WebSockets, SSE, PostgreSQL, MySQL, MongoDB, Firebase, SQLite.
+        \item \textbf{Front-end, Mobile e Infra:} React, Next.js, Tailwind CSS, React Native, Expo, Flutter, Docker, Testcontainers, GCP, LocalStack, Linux, Git/GitHub, Vitest, Playwright, Claude Code, MCP, Vercel AI SDK.
+        \item \textbf{Certificações e Idiomas:} Claude Code in Action (Anthropic, Ago 2026); AI Engineer Associate e Intermediate Git (DataCamp, Jul 2026); Português (Nativo); Inglês (C1 Advanced -- Stafford House International, Set 2026).
     \end{itemize}
 
 \end{document}

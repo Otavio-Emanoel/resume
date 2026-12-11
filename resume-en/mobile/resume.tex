@@ -1,0 +1,166 @@
+% % GitHub Repo and Documentation: https://github.com/celiobjunior/resume-template
+% % Copyright © 2025 Celio B Junior. All rights reserved.
+
+\documentclass[a4paper,10pt]{article}
+
+% --- PACKAGES ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{geometry}
+\usepackage{hyperref}
+
+% --- DOCUMENT CONFIGURATION ---
+\geometry{top=0.75cm, bottom=0.75cm, left=1.0cm, right=1.0cm}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.5pt}
+
+\hypersetup{
+    pdftitle={CV Otavio Emanoel de Lima Porto - Mobile},
+    pdfauthor={Otavio Emanoel de Lima Porto},
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+    citecolor=black,
+    bookmarksdepth=1
+}
+
+\setcounter{secnumdepth}{0}
+
+\renewcommand{\section}[1]{%
+  \par\vspace{0.8ex plus 0.2ex minus 0.1ex}%
+  \noindent{\Large\bfseries #1}\par\nobreak
+  \vspace{-0.8ex}%
+  \noindent\rule{\linewidth}{0.4pt}\par\nobreak
+  \vspace{0.15ex}%
+}
+
+\makeatletter
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {0.75ex \@plus 0.15ex \@minus 0.1ex}%
+  {0.1ex \@plus 0.1ex}%
+  {\normalfont\normalsize}}
+\def\@listi{\leftmargin\leftmargini
+            \parsep 0pt%
+            \topsep 1pt%
+            \itemsep 0pt%
+            \partopsep 0pt}
+\let\@listI\@listi
+\@listi
+\makeatother
+\setlength{\leftmargini}{1.5em}
+
+% --- BEGIN DOCUMENT ---
+\begin{document}
+
+% --- HEADER ---
+\begin{center}
+    {\LARGE \textbf{Otavio Emanoel de Lima Porto}}
+    \\ [0.05cm]
+    Peruíbe, SP, Brazil (GMT-3)
+    {\textbullet}
+    \href{mailto:otavioemanuel6b@gmail.com}{otavioemanuel6b@gmail.com}
+    {\textbullet}
+    \href{https://www.linkedin.com/in/otavioelima/}{linkedin.com/in/otavioelima}
+    {\textbullet}
+    \href{https://github.com/Otavio-Emanoel}{github.com/Otavio-Emanoel}
+    {\textbullet}
+    \href{https://Otavio-Emanoel-dev.vercel.app}{Portfolio}
+\end{center}
+
+% --- PROFESSIONAL SUMMARY ---
+\section{Professional Summary}
+Mobile \& Full-Stack Software Engineer specializing in React Native, Expo, TypeScript, and Node.js back-end APIs. Experienced in shipping cross-platform mobile and web products in production --- from accessible AI-assisted apps and institutional scheduling systems to telemedicine and real-time communication platforms.
+
+% --- EXPERIENCE ---
+\section{Experience}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Yup Chat} \hfill \textit{Internship -- Hybrid (Peruíbe, SP)}
+        }{
+            Yup Chat -- Internship
+        }}
+    \textit{Software Engineer (PHP/Laravel, Java, PostgreSQL, Docker) \hfill Jul 2026 -- Present}
+        \begin{itemize}
+            \item Engineered full-stack features and real-time chat workflows for an automated customer service platform, resolving concurrency bottlenecks and improving end-to-end responsiveness.
+            \item Built and maintained REST API endpoints in PHP (Laravel) and Java, authoring API documentation and unit tests to ensure back-end reliability for client applications.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Médicos Consulta Online} \hfill \href{https://medicosconsultasonline.com.br/}{medicosconsultasonline.com.br} {\textbullet} \textit{Contract -- Remote}
+        }{
+            Medicos Consulta Online -- Contract
+        }}
+    \textit{Software Engineer (Next.js, Express.js, Firebase) \hfill Jun 2025 -- Dec 2025}
+        \begin{itemize}
+            \item Engineered and shipped an on-demand telemedicine subscriber portal integrating the Rapidoc API for automated scheduling and the Asaas API for recurring payments and subscription management in one unified interface.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{EtecNotes} \hfill \href{https://etecnotes.com.br}{etecnotes.com.br} {\textbullet} \textit{Contract -- Remote}
+        }{
+            EtecNotes -- Contract
+        }}
+    \textit{Software Engineer (Node.js, React, Express.js) \hfill Dec 2025 -- Feb 2026}
+        \begin{itemize}
+            \item Owned the end-to-end SDLC of an educational management platform, replacing fragmented academic record workflows for staff and students on schedule.
+        \end{itemize}
+
+% --- MOBILE & FULL-STACK PROJECTS ---
+\section{Projects}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Tempera} \hfill \href{https://tempera.vercel.app}{tempera.vercel.app}
+        }{
+            Tempera -- Mobile and Web Platform
+        }}
+    \textit{Inclusive Culinary Assistance (React Native 0.86, Expo SDK 57, Node.js 20, Fastify, TypeScript)}
+        \begin{itemize}
+            \item Built cross-platform mobile (React Native / Expo) and Next.js interfaces paired with a Clean Architecture Fastify and TypeScript API (Zod, OpenAPI 3.0) designed for sensory preferences and hands-free kitchen use.
+            \item Integrated hybrid AI (Gemini + Ollama Qwen 2.5), MediaPipe Hands gestures, Web Speech voice commands, and Asaas PIX payments, backed by 280 Vitest and 49 Playwright E2E tests.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{LabControl} \hfill \href{https://github.com/Otavio-Emanoel/LabControl}{github.com/Otavio-Emanoel/LabControl}
+        }{
+            LabControl -- GitHub
+        }}
+    \textit{Cross-Platform Laboratory Scheduling System (React Native, Node.js, Express, MySQL)}
+        \begin{itemize}
+            \item Built and deployed a React Native mobile and web scheduling solution adopted in production at Etec de Peruíbe, replacing manual logs with dynamic booking and digital lab usage tracking.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{JobDeck} \hfill \textit{Mobile Application}
+        }{
+            JobDeck -- Mobile Application
+        }}
+    \textit{Mobile Resume Generator (React Native, Expo)}
+        \begin{itemize}
+            \item Developed a mobile resume builder in React Native and Expo supporting multi-format document generation and export to PDF, DOCX, and image files directly on device.
+        \end{itemize}
+
+% --- EDUCATION ---
+\section{Education}
+    \subsection*{\texorpdfstring{
+            \textbf{Etec de Peruíbe} \hfill Peruíbe, SP
+        }{
+            Etec de Peruibe -- Peruibe, SP
+        }}
+    \textit{Technical High School Program in Systems Development \hfill Feb 2024 -- Dec 2026}
+    \begin{itemize}
+        \item Focused on mobile development, full-stack engineering, and software architecture; awarded CPS scholarship to London, England (Sep 2026) and 1st Place at Etec Hackathon (2025).
+        \item \textbf{Academic Honors:} OBMEP Bronze Medal (2022) and PIC/IMPA Junior Scientific Initiation scholarship (2023).
+    \end{itemize}
+
+% --- SKILLS & CERTIFICATIONS ---
+\section{Skills \& Certifications}
+    \begin{itemize}
+        \item \textbf{Mobile \& Front-end:} React Native (0.86), Expo (SDK 57), Flutter, React (19), Next.js (16), Tailwind CSS, TypeScript, JavaScript.
+        \item \textbf{Back-end \& Data:} Node.js, Fastify, Express.js, REST APIs, Firebase, MySQL, PostgreSQL, MongoDB, PHP (Laravel), Java.
+        \item \textbf{Testing, Tooling \& Certs:} Vitest, Playwright, Docker, Git/GitHub, Claude Code in Action (Anthropic), AI Engineer Associate \& Intermediate Git (DataCamp), Java \& AI Bootcamp (Itaú/DIO, in progress).
+        \item \textbf{Languages:} Portuguese (Native), English (C1 Advanced -- Stafford House International, London, Sep 2026).
+    \end{itemize}
+
+\end{document}

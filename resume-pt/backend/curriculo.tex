@@ -1,0 +1,165 @@
+% % GitHub Repo and Documentation: https://github.com/celiobjunior/resume-template
+% % Copyright © 2025 Celio B Junior. All rights reserved.
+
+\documentclass[a4paper,10pt]{article}
+
+% --- PACKAGES ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{geometry}
+\usepackage{hyperref}
+
+% --- DOCUMENT CONFIGURATION ---
+\geometry{top=0.75cm, bottom=0.75cm, left=1.0cm, right=1.0cm}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.5pt}
+
+\hypersetup{
+    pdftitle={CV Otavio Emanoel de Lima Porto - Back-end},
+    pdfauthor={Otavio Emanoel de Lima Porto},
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+    citecolor=black,
+    bookmarksdepth=1
+}
+
+\setcounter{secnumdepth}{0}
+
+\renewcommand{\section}[1]{%
+  \par\vspace{0.75ex plus 0.2ex minus 0.1ex}%
+  \noindent{\Large\bfseries #1}\par\nobreak
+  \vspace{-0.8ex}%
+  \noindent\rule{\linewidth}{0.4pt}\par\nobreak
+  \vspace{0.15ex}%
+}
+
+\makeatletter
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {0.65ex \@plus 0.15ex \@minus 0.1ex}%
+  {0.1ex \@plus 0.1ex}%
+  {\normalfont\normalsize}}
+\def\@listi{\leftmargin\leftmargini
+            \parsep 0pt%
+            \topsep 1pt%
+            \itemsep 0pt%
+            \partopsep 0pt}
+\let\@listI\@listi
+\@listi
+\makeatother
+\setlength{\leftmargini}{1.5em}
+
+% --- BEGIN DOCUMENT ---
+\begin{document}
+
+% --- HEADER ---
+\begin{center}
+    {\LARGE \textbf{Otavio Emanoel de Lima Porto}}
+    \\ [0.05cm]
+    Peruíbe, SP
+    {\textbullet}
+    \href{mailto:otavioemanuel6b@gmail.com}{otavioemanuel6b@gmail.com}
+    {\textbullet}
+    \href{https://www.linkedin.com/in/otavioelima/}{linkedin.com/in/otavioelima}
+    {\textbullet}
+    \href{https://github.com/Otavio-Emanoel}{github.com/Otavio-Emanoel}
+    {\textbullet}
+    \href{https://Otavio-Emanoel-dev.vercel.app}{Portfólio}
+\end{center}
+
+% --- RESUMO PROFISSIONAL ---
+\section{Resumo Profissional}
+Engenheiro de Software Back-end com foco em Go, Node.js, Java e PHP, atuando em APIs REST/WebSocket, sistemas distribuídos, concorrência e infraestrutura Docker e GCP. Experiência prática reduzindo latência e tráfego de rede em produção, otimizando bancos relacionais/NoSQL e escrevendo testes automatizados.
+
+% --- EXPERIÊNCIA PROFISSIONAL ---
+\section{Experiência Profissional}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Yup Chat} \hfill \textit{Estágio -- Híbrido (Peruíbe, SP)}
+        }{
+            Yup Chat -- Estágio
+        }}
+    \textit{Engenheiro de Software (PHP/Laravel, Java, PostgreSQL, Docker) \hfill Jul 2026 -- Atual}
+        \begin{itemize}
+            \item Construí e mantive APIs REST em PHP (Laravel) e Java com documentação e testes unitários para plataforma automatizada de atendimento.
+            \item Eliminei gargalos de concorrência em chats em tempo real, otimizei consultas PostgreSQL e adotei fluxo com IA (Claude Code + ClickUp MCP) para acelerar entregas.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{ArbCompany} \hfill \href{https://arb-company.vercel.app}{arb-company.vercel.app} {\textbullet} \textit{Meio Período -- Remoto}
+        }{
+            ArbCompany -- Meio Período
+        }}
+    \textit{Engenheiro de Software (Go, Fastify, WebSockets, MongoDB, Docker, GCP) \hfill Fev 2026 -- Jul 2026}
+        \begin{itemize}
+            \item Arquitetei motor distribuído de arbitragem de criptomoedas em tempo real integrando APIs de 5 corretoras via pipelines WebSocket de baixa latência.
+            \item Provisionei infraestrutura Docker em VPS no GCP (99,9\% de uptime) e reduzi respostas de 10MB e 8s para 1MB e 0,4s ($\sim$90\% menos egress) com Brotli/Gzip em 30.000+ msgs/ciclo.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Médicos Consulta Online} \hfill \href{https://medicosconsultasonline.com.br/}{medicosconsultasonline.com.br} {\textbullet} \textit{Contrato -- Remoto}
+        }{
+            Medicos Consulta Online -- Contrato
+        }}
+    \textit{Engenheiro de Software (Express.js, Firebase, Next.js) \hfill Jun 2025 -- Dez 2025}
+        \begin{itemize}
+            \item Projetei a camada de serviços de portal de telemedicina integrando a API Rapidoc para agendamento automatizado e a API Asaas para gestão de assinaturas e cobranças recorrentes.
+        \end{itemize}
+
+% --- PROJETOS BACK-END ---
+\section{Projetos}
+
+    \subsection*{\texorpdfstring{
+            \textbf{MigrationCore} \hfill \href{https://github.com/Otavio-Emanoel/migrationcore}{github.com/Otavio-Emanoel/migrationcore}
+        }{
+            MigrationCore -- GitHub
+        }}
+    \textit{Plataforma de Paridade e Self-Healing em Migração Cloud (Go, SQLite, Docker, Testcontainers, LocalStack)}
+        \begin{itemize}
+            \item Desenvolvi workspace multi-módulo em Go (\texttt{shared/}, \texttt{backend/}, \texttt{workers/}, \texttt{validations/}) com máquina de estados SQLite, \texttt{mc-worker} e \texttt{mc-validator} usando Docker, Testcontainers, LocalStack/\texttt{tflocal} (SQS, S3, DynamoDB) e PostgreSQL.
+            \item Implementei isolamento via \texttt{git worktree} com Tamper Guard, orquestração BYO-CLI de agentes headless e streaming em tempo real via API REST/SSE.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{MEI Arbitrage} \hfill Ago 2026 -- Set 2026
+        }{
+            MEI Arbitrage -- Motor Back-end
+        }}
+    \textit{Motor de Arbitragem de Taxas de Pagamento (Go, Goroutines/CSP, Arquitetura Hexagonal, Docker)}
+        \begin{itemize}
+            \item Desenvolvi back-end de arbitragem em tempo real utilizando concorrência nativa em Go (Goroutines/CSP) e Arquitetura Hexagonal, atingindo latência média de $\sim$42ms e cobertura de testes unitários superior a 90\%, containerizado com Docker.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Tempera (API Back-end)} \hfill \href{https://tempera.vercel.app}{tempera.vercel.app}
+        }{
+            Tempera -- API Back-end
+        }}
+    \textit{Monólito Modular de Assistência Culinária (Node.js 20, Fastify 4.28+, TypeScript, Clean Architecture, Zod, OpenAPI 3.0)}
+        \begin{itemize}
+            \item Projetei API com Clean Architecture, validação de contratos com Zod, documentação OpenAPI 3.0, orquestração de IA híbrida (Gemini + Ollama local), pagamentos via Asaas PIX e suíte de 280 testes unitários/integração em Vitest.
+        \end{itemize}
+
+% --- FORMAÇÃO ACADÊMICA ---
+\section{Formação Acadêmica}
+    \subsection*{\texorpdfstring{
+            \textbf{Etec de Peruíbe} \hfill Peruíbe, SP
+        }{
+            Etec de Peruibe -- Peruibe, SP
+        }}
+    \textit{Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas \hfill Fev 2024 -- Dez 2026}
+    \begin{itemize}
+        \item \textbf{Intercâmbio e Prêmios:} Bolsa CPS em Londres, Inglaterra (Set 2026); 1\textordmasculine{} Lugar Hackathon Etec (2025); Bronze OBMEP (2022); Bolsista PIC/IMPA (2023).
+    \end{itemize}
+
+% --- HABILIDADES E CERTIFICAÇÕES ---
+\section{Habilidades e Certificações}
+    \begin{itemize}
+        \item \textbf{Linguagens e Back-end:} Go (Goroutines/CSP), Node.js, TypeScript, Fastify, Express.js, Java, PHP (Laravel), REST, WebSockets, SSE, OpenAPI 3.0, Zod, Clean \& Hexagonal Architecture.
+        \item \textbf{Bancos, Infra e Testes:} PostgreSQL, MongoDB, MySQL, SQLite, Firebase, Docker, Testcontainers, GCP VPS, LocalStack/\texttt{tflocal}, Linux, Git/GitHub/Gitea, Testes Unitários (Go, Vitest, PHP/Java), Spec-Driven Development.
+        \item \textbf{Certificações e Idiomas:} Claude Code in Action (Anthropic), AI Engineer Associate e Intermediate Git (DataCamp), Bootcamp Java e IA (Itaú/DIO, em andamento); Português (Nativo); Inglês (C1 Advanced -- Stafford House, Set 2026).
+    \end{itemize}
+
+\end{document}

@@ -1,0 +1,164 @@
+% % GitHub Repo and Documentation: https://github.com/celiobjunior/resume-template
+% % Copyright © 2025 Celio B Junior. All rights reserved.
+
+\documentclass[a4paper,10pt]{article}
+
+% --- PACKAGES ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{geometry}
+\usepackage{hyperref}
+
+% --- DOCUMENT CONFIGURATION ---
+\geometry{top=0.75cm, bottom=0.75cm, left=1.0cm, right=1.0cm}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.5pt}
+
+\hypersetup{
+    pdftitle={CV Otavio Emanoel de Lima Porto - Estagio e Junior},
+    pdfauthor={Otavio Emanoel de Lima Porto},
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+    citecolor=black,
+    bookmarksdepth=1
+}
+
+\setcounter{secnumdepth}{0}
+
+\renewcommand{\section}[1]{%
+  \par\vspace{0.8ex plus 0.2ex minus 0.1ex}%
+  \noindent{\Large\bfseries #1}\par\nobreak
+  \vspace{-0.8ex}%
+  \noindent\rule{\linewidth}{0.4pt}\par\nobreak
+  \vspace{0.15ex}%
+}
+
+\makeatletter
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {0.7ex \@plus 0.2ex \@minus 0.1ex}%
+  {0.1ex \@plus 0.1ex}%
+  {\normalfont\normalsize}}
+\def\@listi{\leftmargin\leftmargini
+            \parsep 0pt%
+            \topsep 1pt%
+            \itemsep 0pt%
+            \partopsep 0pt}
+\let\@listI\@listi
+\@listi
+\makeatother
+\setlength{\leftmargini}{1.5em}
+
+% --- BEGIN DOCUMENT ---
+\begin{document}
+
+% --- HEADER ---
+\begin{center}
+    {\LARGE \textbf{Otavio Emanoel de Lima Porto}}
+    \\ [0.05cm]
+    Peruíbe, SP
+    {\textbullet}
+    \href{mailto:otavioemanuel6b@gmail.com}{otavioemanuel6b@gmail.com}
+    {\textbullet}
+    \href{https://www.linkedin.com/in/otavioelima/}{linkedin.com/in/otavioelima}
+    {\textbullet}
+    \href{https://github.com/Otavio-Emanoel}{github.com/Otavio-Emanoel}
+    {\textbullet}
+    \href{https://Otavio-Emanoel-dev.vercel.app}{Portfólio}
+\end{center}
+
+% --- RESUMO ---
+\section{Resumo}
+Desenvolvedor de Software Júnior / Estagiário com experiência prática em desenvolvimento back-end e full-stack com Node.js, TypeScript, React, Next.js, Java, PHP, Go, PostgreSQL e Docker. Vivência em projetos reais de produção, APIs REST, testes automatizados e trabalho colaborativo com Git, ClickUp e revisão de código. Inglês C1 Advanced certificado em Londres.
+
+% --- FORMAÇÃO ---
+\section{Formação}
+    \subsection*{\texorpdfstring{
+            \textbf{Etec de Peruíbe} \hfill Peruíbe, SP
+        }{
+            Etec de Peruibe -- Peruibe, SP
+        }}
+    \textit{Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas \hfill Fev 2024 -- Dez 2026}
+    \begin{itemize}
+        \item \textbf{Intercâmbio Internacional:} Bolsista pelo Centro Paula Souza (CPS) na Inglaterra -- Londres (Set 2026), com certificação C1 Advanced English pela Stafford House International.
+        \item \textbf{Premiações e Bolsas:} 1\textordmasculine{} Lugar no Hackathon da Etec de Peruíbe (2025); Medalha de Bronze na OBMEP (2022); Bolsista de Iniciação Científica Júnior -- PIC/IMPA (2023).
+    \end{itemize}
+
+% --- EXPERIÊNCIA ---
+\section{Experiência}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Yup Chat} \hfill \textit{Estágio -- Híbrido (Peruíbe, SP)}
+        }{
+            Yup Chat -- Estágio
+        }}
+    \textit{Engenheiro de Software (PHP/Laravel, Java, PostgreSQL, Docker) \hfill Jul 2026 -- Atual}
+        \begin{itemize}
+            \item Desenvolvi funcionalidades full-stack e chat em tempo real em plataforma de atendimento, eliminando gargalos de concorrência e mantendo APIs REST em PHP (Laravel) e Java com testes unitários e otimização PostgreSQL.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{ArbCompany} \hfill \href{https://arb-company.vercel.app}{arb-company.vercel.app} {\textbullet} \textit{Meio Período -- Remoto}
+        }{
+            ArbCompany -- Meio Período
+        }}
+    \textit{Engenheiro de Software (Go, React, Fastify, MongoDB, Docker, GCP) \hfill Fev 2026 -- Jul 2026}
+        \begin{itemize}
+            \item Arquitetei motor distribuído integrando APIs de 5 corretoras via WebSockets em Docker/GCP (99,9\% uptime), reduzindo respostas de 10MB e 8s para 1MB e 0,4s ($\sim$90\% menos egress em 30.000+ msgs/ciclo).
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Médicos Consulta Online} \hfill \href{https://medicosconsultasonline.com.br/}{medicosconsultasonline.com.br} {\textbullet} \textit{Contrato -- Remoto}
+        }{
+            Medicos Consulta Online -- Contrato
+        }}
+    \textit{Engenheiro de Software (Next.js, Express.js, Firebase) \hfill Jun 2025 -- Dez 2025}
+        \begin{itemize}
+            \item Desenvolvi portal de telemedicina integrando a API Rapidoc para agendamento automatizado e a API Asaas para cobranças recorrentes e gestão de assinaturas.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{EtecNotes} \hfill \href{https://etecnotes.com.br}{etecnotes.com.br} {\textbullet} \textit{Contrato -- Remoto}
+        }{
+            EtecNotes -- Contrato
+        }}
+    \textit{Engenheiro de Software (Node.js, React, Express.js) \hfill Dez 2025 -- Fev 2026}
+        \begin{itemize}
+            \item Conduzi o ciclo completo de desenvolvimento (SDLC) de plataforma de gestão educacional para equipe escolar e alunos dentro dos prazos.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Etec de Peruíbe} \hfill \textit{Voluntário -- Peruíbe, SP}
+        }{
+            Etec de Peruibe -- Monitoria Voluntária
+        }}
+    \textit{Monitor Voluntário de Laboratório de Informática (80+ horas) \hfill Jan 2025 -- Dez 2025}
+        \begin{itemize}
+            \item Prestei mentoria técnica a alunos em lógica de programação, configuração de ambiente de desenvolvimento e manutenção dos laboratórios.
+        \end{itemize}
+
+% --- PROJETOS ---
+\section{Projetos}
+    \begin{itemize}
+        \item \textbf{Tempera (TCC -- \href{https://tempera.vercel.app}{tempera.vercel.app}):} Plataforma web/mobile inclusiva de assistência culinária com Node.js, Fastify, TypeScript, Next.js, React Native, Expo, IA híbrida (Gemini/Ollama), Asaas PIX, 280 testes Vitest e 49 E2E Playwright.
+        \item \textbf{LabControl (\href{https://github.com/Otavio-Emanoel/LabControl}{github.com/Otavio-Emanoel/LabControl}):} Sistema multiplataforma em React Native, Node.js, Express e MySQL adotado em produção na Etec de Peruíbe para agendamento digital de laboratórios.
+        \item \textbf{Includy (Hackathon 2026):} Aplicação web full-stack de acessibilidade com tradução em tempo real assistida por IA.
+    \end{itemize}
+
+% --- CERTIFICAÇÕES ---
+\section{Certificações}
+    \begin{itemize}
+        \item \textbf{Certificações:} Claude Code in Action (Anthropic); AI Engineer Associate e Intermediate Git (DataCamp); C1 Advanced English (Stafford House, Londres); Bootcamp Java e IA (Itaú/DIO, em andamento).
+        \item \textbf{Comunidade:} Palestrante convidado na aula sobre Agentes de IA no Desenvolvimento Web para o curso técnico de TI da Etec de Peruíbe (Nov 2026).
+    \end{itemize}
+
+% --- HABILIDADES ---
+\section{Habilidades}
+    \begin{itemize}
+        \item \textbf{Técnicas:} Git, GitHub, APIs REST, Node.js, TypeScript, JavaScript, React, Next.js, Fastify, Express.js, Java, PHP, Laravel, Go, SQL, PostgreSQL, MySQL, MongoDB, Firebase, Docker, Testes Automatizados (Vitest, Playwright), React Native, Linux.
+        \item \textbf{Idiomas:} Português (Nativo), Inglês (C1 Avançado -- Stafford House International).
+    \end{itemize}
+
+\end{document}

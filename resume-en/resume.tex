@@ -14,33 +14,32 @@
 \geometry{top=0.75cm, bottom=0.75cm, left=1.0cm, right=1.0cm}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{2pt}
+\setlength{\parskip}{1.5pt}
 
 \hypersetup{
-    pdftitle={CV Otavio Emanoel de Lima Porto},
+    pdftitle={CV Otavio Emanoel de Lima Porto - General},
     pdfauthor={Otavio Emanoel de Lima Porto},
     colorlinks=true,
     linkcolor=black,
     urlcolor=black,
     citecolor=black,
-    bookmarksdepth=1 
+    bookmarksdepth=1
 }
 
 \setcounter{secnumdepth}{0}
 
-% Adjust title spacing to save vertical space (without titlesec)
 \renewcommand{\section}[1]{%
-  \par\vspace{1.0ex plus 0.2ex minus 0.1ex}%
+  \par\vspace{0.75ex plus 0.2ex minus 0.1ex}%
   \noindent{\Large\bfseries #1}\par\nobreak
   \vspace{-0.8ex}%
   \noindent\rule{\linewidth}{0.4pt}\par\nobreak
-  \vspace{0.2ex}%
+  \vspace{0.15ex}%
 }
 
 \makeatletter
 \renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
-  {0.9ex \@plus 0.2ex \@minus 0.1ex}%
-  {0.15ex \@plus 0.1ex}%
+  {0.65ex \@plus 0.15ex \@minus 0.1ex}%
+  {0.1ex \@plus 0.1ex}%
   {\normalfont\normalsize}}
 \def\@listi{\leftmargin\leftmargini
             \parsep 0pt%
@@ -57,13 +56,13 @@
 
 % --- HEADER ---
 \begin{center}
-    {\LARGE \textbf{Otavio Emanoel de Lima Porto}} 
+    {\LARGE \textbf{Otavio Emanoel de Lima Porto}}
     \\ [0.05cm]
-    Peruíbe, SP
+    Peruíbe, SP, Brazil (GMT-3)
     {\textbullet}
-    \href{mailto:otavioemanuel6b@gmail.com}{otavioemanuel6b@gmail.com} 
+    \href{mailto:otavioemanuel6b@gmail.com}{otavioemanuel6b@gmail.com}
     {\textbullet}
-    \href{https://www.linkedin.com/in/otavioelima/}{linkedin.com/in/otavioelima} 
+    \href{https://www.linkedin.com/in/otavioelima/}{linkedin.com/in/otavioelima}
     {\textbullet}
     \href{https://github.com/Otavio-Emanoel}{github.com/Otavio-Emanoel}
     {\textbullet}
@@ -72,93 +71,104 @@
 
 % --- PROFESSIONAL SUMMARY ---
 \section{Professional Summary}
-Full-Stack Developer focused on back-end development, automation, and API integrations. Experienced in building web and mobile applications using Node.js, TypeScript, React, React Native, and Next.js. Practical experience in real-world projects across fintech, telemedicine, and public administration, with knowledge of cloud infrastructure and scalable systems.
+Software Engineer (back-end leaning full-stack) building distributed systems, REST/WebSocket APIs, and web/mobile apps with Go, Node.js, TypeScript, React, Next.js, Java, and PHP on Docker and GCP.
 
-% --- SECTIONS ---
-
-\section{Education}
-    \subsection*{\texorpdfstring{
-            \textbf{Etec de Peruíbe} \hfill Peruíbe, SP
-        }{
-            Etec de Peruíbe -- Peruíbe, SP
-        }}
-    \textit{Technical High School Program in Systems Development \hfill Feb 2024 - Dec 2026}
-    \begin{itemize}
-        \item Currently in the 3rd year, focused on programming logic, full-stack development, and mobile development.
-        \item \textbf{Exchange Program:} Awarded a Centro Paula Souza (CPS) scholarship to study in England (2026).
-        \item \textbf{Technology Awards:} 1st Place at the Etec de Peruíbe Hackathon (2025).
-        \item \textbf{Academic Achievements:} Bronze Medal at OBMEP (2022) and Junior Scientific Initiation scholarship - PIC (2023).
-    \end{itemize}
-
-\section{Experience and Projects}
+% --- EXPERIENCE ---
+\section{Experience}
 
     \subsection*{\texorpdfstring{
-            \textbf{Yup Chat} \hfill \textit{Internship}
+            \textbf{Yup Chat} \hfill \textit{Internship -- Hybrid (Peruíbe, SP)}
         }{
             Yup Chat -- Internship
         }}
-    \textit{Software Engineer \hfill Jul 2026 - Present}
-        \begin{itemize} 
-            \item Engineered full-stack features and real-time chat workflows for an automated customer service platform, eliminating concurrency bottlenecks and streamlining end-to-end user experiences.
-            \item Built and maintained REST API endpoints in PHP (Laravel) and Java, authoring API documentation and unit tests to ensure service reliability.
+    \textit{Software Engineer (PHP/Laravel, Java, PostgreSQL) \hfill Jul 2026 -- Present}
+        \begin{itemize}
+            \item Engineered full-stack features and real-time chat workflows for an automated customer service platform, eliminating concurrency bottlenecks.
+            \item Built REST APIs in PHP (Laravel) and Java with API docs, unit tests, and PostgreSQL schema/query optimizations.
         \end{itemize}
 
     \subsection*{\texorpdfstring{
-            \textbf{Municipal Department of Education} \hfill Peruíbe, SP
+            \textbf{ArbCompany} \hfill \href{https://arb-company.vercel.app}{arb-company.vercel.app} {\textbullet} \textit{Part-time -- Remote}
         }{
-            Department of Education -- Peruíbe, SP
+            ArbCompany -- Part-time
         }}
-    \textit{Web Developer (Partnership Project) \hfill Dec 2025 - Present}
+    \textit{Software Engineer (Go, React, Fastify, MongoDB, Docker, GCP) \hfill Feb 2026 -- Jul 2026}
+        \begin{itemize}
+            \item Architected a distributed real-time cryptocurrency arbitrage engine integrating APIs from 5 exchanges, overcoming execution delays through high-throughput, low-latency WebSocket quote pipelines.
+            \item Provisioned Dockerized infrastructure on Google Cloud (GCP VPS) achieving 99.9\% uptime, and reduced network egress by $\sim$90\% with Brotli/Gzip compression across 30,000+ messages per cycle.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Médicos Consulta Online} \hfill \href{https://medicosconsultasonline.com.br/}{medicosconsultasonline.com.br} {\textbullet} \textit{Contract -- Remote}
+        }{
+            Medicos Consulta Online -- Contract
+        }}
+    \textit{Software Engineer (Next.js, Express.js, Firebase) \hfill Jun 2025 -- Dec 2025}
+        \begin{itemize}
+            \item Engineered and shipped an on-demand telemedicine subscriber portal integrating the Rapidoc API for automated scheduling and the Asaas API for recurring billing, eliminating manual scheduling and payment bottlenecks.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{EtecNotes} \hfill \textit{Contract -- Remote}
+        }{
+            EtecNotes -- Contract
+        }}
+    \textit{Software Engineer (Node.js, React, Express.js) \hfill Dec 2025 -- Feb 2026}
+        \begin{itemize}
+            \item Owned the end-to-end SDLC of an educational management platform, unifying fragmented academic record workflows for school staff and students while meeting all delivery deadlines.
+        \end{itemize}
+
+    \subsection*{\texorpdfstring{
+            \textbf{Municipal Department of Education} \hfill \textit{Partnership Project -- Peruíbe, SP}
+        }{
+            Municipal Department of Education -- Partnership Project
+        }}
+    \textit{Web Developer \hfill Dec 2025 -- Present}
         \begin{itemize}
             \item Refactored and developed the city's new web portal in direct partnership with the municipal administration, modernizing public access to municipal services.
         \end{itemize}
 
-    \subsection*{\texorpdfstring{
-            \textbf{ArbCompany} \hfill \href{https://arb-company.vercel.app}{Website Link}
-        }{
-            ArbCompany -- Part-time
-        }}
-    \textit{Software Engineer -- Part-time (React, Go, Fastify, MongoDB) \hfill Feb 2026 - Jul 2026}
-        \begin{itemize} 
-            \item Architected a distributed real-time cryptocurrency arbitrage engine integrating APIs from 5 exchanges, overcoming execution delays through high-throughput, low-latency quote pipelines.
-            \item Provisioned and optimized hosting infrastructure on a Google Cloud VPS to ensure high availability and low-latency data traffic for financial operations.
-        \end{itemize}
+% --- PROJECTS ---
+\section{Projects}
 
     \subsection*{\texorpdfstring{
-            \textbf{EtecNotes} \hfill \textit{Contract}
+            \textbf{MigrationCore} \hfill \href{https://github.com/Otavio-Emanoel/migrationcore}{github.com/Otavio-Emanoel/migrationcore}
         }{
-            EtecNotes -- Contract
+            MigrationCore -- GitHub
         }}
-    \textit{Software Engineer (Node.js, React, Express.js) \hfill Dec 2025 - Feb 2026}
-        \begin{itemize} 
-            \item Owned the end-to-end SDLC of an educational management platform, resolving fragmented academic record flows for staff and students while meeting all delivery deadlines.
-        \end{itemize}
-
-    \subsection*{\texorpdfstring{
-            \textbf{Médicos Consulta Online} \hfill \href{https://medicosconsultasonline.com.br/}{Website Link}
-        }{
-            Médicos Consulta Online -- Contract
-        }}
-    \textit{Software Engineer -- Contract (Next.js, Express.js, Firebase) \hfill Jun 2025 - Dec 2025}
-        \begin{itemize} 
-            \item Engineered and shipped an on-demand telemedicine subscriber portal, resolving patient scheduling bottlenecks and manual recurring billing discrepancies.
-            \item Integrated the Rapidoc API for automated scheduling and the Asaas API for recurring payments and subscription management in a unified dashboard.
-        \end{itemize}
-
-    \subsection*{\texorpdfstring{
-            \textbf{LabControl} \hfill \href{https://github.com/Otavio-Emanoel/LabControl}{Repository Link}
-        }{
-            LabControl -- GitHub
-        }}
-    \textit{Mobile and Web Developer (React Native, Express, MySQL) \hfill Academic Project}
+    \textit{Cloud Migration Parity \& Self-Healing (Go, Docker, Testcontainers, LocalStack, PostgreSQL, Next.js)}
         \begin{itemize}
-            \item Built a cross-platform mobile (React Native) and web solution with a Node.js back-end, replacing manual processes with dynamic scheduling and digital usage control for Etec de Peruíbe laboratories.
+            \item Built a multi-module Go platform (SDD) with \texttt{mc-worker} discovery, \texttt{mc-validator} ephemeral twins (Docker, Testcontainers, LocalStack / \texttt{tflocal}, PostgreSQL), \texttt{git worktree} Tamper Guard, BYO-CLI agents, and a Next.js REST/SSE Control Plane.
         \end{itemize}
 
-\section{Skills}
+    \subsection*{\texorpdfstring{
+            \textbf{Têmpera} \hfill \href{https://tempera.vercel.app}{tempera.vercel.app}
+        }{
+            Tempera -- Web and Mobile Platform
+        }}
+    \textit{Inclusive Culinary Assistance (Node.js, Fastify, TypeScript, Next.js 16, React Native, Expo, Vitest, Playwright)}
+        \begin{itemize}
+            \item Engineered a Clean Architecture monolith (Zod, OpenAPI 3.0) with web/mobile clients supporting hands-free kitchen use via MediaPipe Hands gestures, Web Speech API, hybrid Gemini/Ollama AI, and Asaas PIX (280 Vitest + 49 Playwright E2E tests).
+        \end{itemize}
+
+% --- EDUCATION ---
+\section{Education}
+    \subsection*{\texorpdfstring{
+            \textbf{Etec de Peruíbe} \hfill Peruíbe, SP
+        }{
+            Etec de Peruibe -- Peruibe, SP
+        }}
+    \textit{Technical High School Program in Systems Development \hfill Feb 2024 -- Dec 2026}
     \begin{itemize}
-        \item \textbf{Technical:} Node.js, Express, TypeScript, JavaScript, Java, PHP, Laravel, React, Next.js, React Native, Flutter, Go, MySQL, MongoDB, Firebase, Git/GitHub, Linux.
-        \item \textbf{Languages:} Portuguese (Native), English (C1 - Advanced, Stafford House International Certification).
+        \item \textbf{Exchange \& Awards:} Centro Paula Souza scholarship in London, England (Sep 2026); 1st Place at Etec de Peruíbe Hackathon (2025); OBMEP Bronze Medal (2022); PIC/IMPA Junior Scientific Initiation scholarship (2023).
+    \end{itemize}
+
+% --- SKILLS & CERTIFICATIONS ---
+\section{Skills \& Certifications}
+    \begin{itemize}
+        \item \textbf{Back-end \& Data:} Go, TypeScript, JavaScript, Java, PHP, SQL, Node.js, Fastify, Express.js, Laravel, REST, WebSockets, SSE, PostgreSQL, MySQL, MongoDB, Firebase, SQLite.
+        \item \textbf{Front-end, Mobile \& Infra:} React, Next.js, Tailwind CSS, React Native, Expo, Flutter, Docker, Testcontainers, GCP, LocalStack, Linux, Git/GitHub, Vitest, Playwright, Claude Code, MCP, Vercel AI SDK.
+        \item \textbf{Certifications \& Languages:} Claude Code in Action (Anthropic, Aug 2026); AI Engineer Associate \& Intermediate Git (DataCamp, Jul 2026); Portuguese (Native); English (C1 Advanced -- Stafford House International, Sep 2026).
     \end{itemize}
 
 \end{document}
