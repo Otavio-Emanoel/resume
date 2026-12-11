@@ -1,10 +1,10 @@
-# Master Profile — Otávio Emanoel de Lima Porto
+# Master Profile — Otavio Emanoel de Lima Porto
 
 Documento mestre consolidado para geração automatizada de currículos em LaTeX (EN e PT) segmentados por stack. Todas as informações abaixo são factuais e verificadas a partir do modelo base (`resume.tex`) e do histórico profissional/acadêmico. A IA geradora **não deve inventar métricas, datas, links, empresas ou formações** fora deste documento.
 
 ## 1. Identidade, Contato e Links
 
-- **Nome completo:** Otávio Emanoel de Lima Porto
+- **Nome completo:** Otavio Emanoel de Lima Porto
 - **Localização:** Peruíbe, SP, Brasil (Fuso horário: GMT-3 / alinhamento EST+1 para vagas internacionais)
 - **E-mail:** `otavioemanuel6b@gmail.com`
 - **LinkedIn:** `https://www.linkedin.com/in/otavioelima/` (`linkedin.com/in/otavioelima`)
@@ -50,7 +50,7 @@ Documento mestre consolidado para geração automatizada de currículos em LaTeX
   - Desenvolvimento de funcionalidades full-stack e fluxos de chat em tempo real em plataforma automatizada de atendimento ao cliente, eliminando gargalos de concorrência e melhorando a experiência ponta a ponta.
   - Construção e manutenção de endpoints REST em PHP (Laravel) e Java, com documentação de APIs e testes unitários para garantir confiabilidade dos serviços.
   - Otimização de schemas e consultas em PostgreSQL.
-  - Fluxo avançado de engenharia assistida por IA (Claude Code + ClickUp MCP + revisão automatizada) para entregas técnicas.
+  - Fluxo avançado de engenharia assistida por IA e revisão automatizada de código para entregas técnicas.
 
 ### Secretaria Municipal de Educação de Peruíbe (*Municipal Department of Education* — Projeto em Parceria, Peruíbe, SP)
 - **Cargo:** Web Developer (*Partnership Project*)
