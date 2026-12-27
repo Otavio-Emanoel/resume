@@ -9,7 +9,7 @@ Documento mestre consolidado para geração automatizada de currículos em LaTeX
 - **E-mail:** `otavioemanuel6b@gmail.com`
 - **LinkedIn:** `https://www.linkedin.com/in/otavioelima/` (`linkedin.com/in/otavioelima`)
 - **GitHub:** `https://github.com/Otavio-Emanoel` (`github.com/Otavio-Emanoel`)
-- **Portfólio:** `https://Otavio-Emanoel-dev.vercel.app`
+- **Portfólio:** `https://www.otavio-emanoel.me`
 - **Idiomas:**
   - Português: Nativo
   - Inglês: C1 Advanced (Certificação Stafford House International, Londres — Set 2026)
